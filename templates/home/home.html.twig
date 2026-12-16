@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    </head>
+    <body>
+        {% block welcomeMessage %}
+        {% endblock %}
+
+        {% for item in list_movies %}
+            <ul onclick="window.location.href = window.location.pathname.replace(/\/search-movie\/[^/]+$/,'/search-movie/info/{{ item.id }}')">
+            <li>{{ item.id }}</li>
+            <li>{{ item.title }}</li>
+            <img src="https://image.tmdb.org/t/p/w500{{ item.poster_path }}">
+            </ul>
+        {% endfor %}
+    </body>
+</html>

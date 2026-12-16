@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    </head>
+    <body>
+        {% block welcomeMessage %}
+        {% endblock %}
+
+            <ul>
+            <li>{{ movie.id }}</li>
+            <li>{{ movie.title }}</li>
+            <img src="https://image.tmdb.org/t/p/w500{{ movie.poster_path }}">
+            </ul>
+{% for key, value in movie %}
+    {{ key }} : {{ value }}
+{% endfor %}
+
+    </body>
+</html>
