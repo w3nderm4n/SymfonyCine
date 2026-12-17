@@ -7,10 +7,10 @@
         {% endblock %}
 
         {% for item in list_movies %}
-            <ul onclick="window.location.href = '/SymfonyCine/public/search-movie/info/{{ item.id }}'">
+            <ul title="click pour aller sur la page du film" onclick="window.location.href = '/SymfonyCine/public/search-movie/info/{{ item.id }}'">
             <li>{{ item.id }}</li>
             <li>{{ item.title }}</li>
-            <img src="https://image.tmdb.org/t/p/w500{{ item.poster_path }}">
+            <img alt="baniere du filme {{ item.poster_path|escape }} "src="https://image.tmdb.org/t/p/w500{{ item.poster_path }}">
             </ul>
         {% endfor %}
     </body>
