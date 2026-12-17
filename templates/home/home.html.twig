@@ -7,7 +7,7 @@
         {% endblock %}
 
         {% for item in list_movies %}
-            <ul onclick="window.location.href = window.location.pathname.replace(/\/search-movie\/[^/]+$/,'/search-movie/info/{{ item.id }}')">
+            <ul onclick="window.location.href = '/SymfonyCine/public/search-movie/info/{{ item.id }}'">
             <li>{{ item.id }}</li>
             <li>{{ item.title }}</li>
             <img src="https://image.tmdb.org/t/p/w500{{ item.poster_path }}">
